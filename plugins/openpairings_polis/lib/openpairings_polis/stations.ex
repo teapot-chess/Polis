@@ -68,10 +68,20 @@ defmodule OpenPairingsPolis.Stations do
   ## ---------- join codes ----------
 
   @doc """
-  A fresh join link for `tournament`: `%{code:, url:, expires_at:}`. The
-  caller has already authorised the tournament for `scope`.
+  A fresh join link for `tournament`: `{:ok, %{code:, url:, expires_at:}}`.
+  The caller has already authorised the tournament for `scope`.
+
+  `{:error, :owner_off}` while the account that owns the tournament has the
+  print station switched off (`feature_on?/1`). The join refuses such a code,
+  and a link that cannot work is not handed out.
   """
   def create_join_code(%Scope{} = scope, %Tournament{} = tournament) do
+    if feature_on?(tournament),
+      do: {:ok, insert_join_code(scope, tournament)},
+      else: {:error, :owner_off}
+  end
+
+  defp insert_join_code(scope, tournament) do
     code = :crypto.strong_rand_bytes(32) |> Base.url_encode64(padding: false)
 
     expires_at =
@@ -87,7 +97,7 @@ defmodule OpenPairingsPolis.Stations do
     }
     |> Repo.insert!()
 
-    {:ok, %{code: code, url: join_url(code), expires_at: expires_at}}
+    %{code: code, url: join_url(code), expires_at: expires_at}
   end
 
   @doc "The absolute link a station is given: `<endpoint url>/p/polis/join/<code>`."

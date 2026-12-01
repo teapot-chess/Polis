@@ -139,6 +139,40 @@ defmodule OpenPairingsPolisWeb.StationsLiveTest do
       assert has_element?(view, "#polis-not-enabled")
       refute has_element?(view, "#polis-add-station")
     end
+
+    test "with the owner's feature off, a collaborator is told and gets no link", %{
+      conn: conn,
+      scope: scope,
+      user: owner,
+      tournament: t
+    } do
+      %{user: other} = admin_with_feature(%{user: PairingsEngine.AccountsFixtures.user_fixture()})
+      {:ok, invite} = PairingsEngine.Tournaments.add_collaborator(scope, t, other.email)
+
+      {:ok, _} =
+        PairingsEngine.Tournaments.accept_invitation(Scope.for_user(other), invite.invite_token)
+
+      conn = log_in_user(conn, other)
+
+      {:ok, view, _html} = live(conn, "/p/polis/tournaments/#{t.id}")
+      assert has_element?(view, "#polis-add-station")
+      refute has_element?(view, "#polis-owner-off")
+
+      # Switched off while the page is open: the button is still there to press.
+      {:ok, _} = Features.set_enabled(owner, [])
+      view |> element("#polis-add-station") |> render_click()
+
+      assert has_element?(view, "#polis-owner-off")
+      refute has_element?(view, "#polis-add")
+      refute has_element?(view, "#polis-join-url")
+      refute has_element?(view, "#polis-not-enabled")
+
+      render_click(view, "add_station", %{})
+      assert has_element?(view, "#polis-error")
+
+      assert {:error, :owner_off} = Stations.create_join_code(Scope.for_user(other), t)
+      assert Repo.aggregate(OpenPairingsPolis.JoinCode, :count) == 0
+    end
   end
 
   describe "the overview" do
