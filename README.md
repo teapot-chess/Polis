@@ -65,6 +65,9 @@ link it shows into the page (or, from another device, scan its QR code with
 Manubrium on your phone, which passes the link on). The link works once, for
 fifteen minutes. Choose the printer and the paper. That is the setup.
 
+No button? *Print station* has to be switched on under *Features*, for your
+account and for the tournament owner's; the page says whose is off.
+
 From then on, per tournament:
 
 - **A new round** prints its pairings list (1 to 5 copies) and its place

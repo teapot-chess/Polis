@@ -44,7 +44,7 @@ defmodule PolisWeb.HelpLive do
           <h2>Aansluiten bij een toernooi</h2>
           <ol>
             <li>
-              In OpenPairings: Instellingen van het toernooi → Printstation → "Printstation toevoegen". Er verschijnt een link, als tekst en als QR-code, goed voor één station en vijftien minuten.
+              In OpenPairings: Instellingen van het toernooi → Printstation → "Printstation toevoegen". Er verschijnt een link, als tekst en als QR-code, goed voor één station en vijftien minuten. Geen knop? Dan moet "Printstation" onder Functies aanstaan, bij jouw account en bij dat van de eigenaar van het toernooi; de pagina zegt bij wie het uitstaat.
             </li>
             <li>
               Plak de link in het veld "Aansluiten bij een toernooi" op deze pagina. Staat OpenPairings op een ander toestel open, scan de QR-code dan met Manubrium op je telefoon: Manubrium herkent een link voor Polis en laat je hem kopiëren of delen, zodat hij op deze pc belandt.
@@ -207,7 +207,7 @@ defmodule PolisWeb.HelpLive do
           <h2>Joining a tournament</h2>
           <ol>
             <li>
-              In OpenPairings: the tournament's Settings → Print station → "Add a print station". A link appears, as text and as a QR code, good for one station and fifteen minutes.
+              In OpenPairings: the tournament's Settings → Print station → "Add a print station". A link appears, as text and as a QR code, good for one station and fifteen minutes. No button? "Print station" has to be switched on under Features, for your account and for the tournament owner's; the page says whose is off.
             </li>
             <li>
               Paste the link into the "Join a tournament" field on this page. With OpenPairings open on another device, scan the QR code with Manubrium on your phone: Manubrium recognises a Polis link and lets you copy or share it, so it reaches this PC.

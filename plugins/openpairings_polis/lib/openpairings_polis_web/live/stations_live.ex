@@ -37,11 +37,14 @@ defmodule OpenPairingsPolisWeb.StationsLive do
   @impl true
   def mount(_params, _session, socket) do
     scope = socket.assigns.current_scope
+    enabled? = Features.enabled?(scope, Plugin.feature())
 
     {:ok,
      assign(socket,
        page_title: gettext("Print station"),
-       enabled?: Features.enabled?(scope, Plugin.feature()),
+       enabled?: enabled?,
+       owner_on?: true,
+       ready?: enabled?,
        tournament: nil,
        join: nil,
        latest_round: 0,
@@ -90,9 +93,13 @@ defmodule OpenPairingsPolisWeb.StationsLive do
   end
 
   defp load_stations(socket) do
-    stations = Stations.list_stations(socket.assigns.tournament.id)
+    %{tournament: tournament, enabled?: enabled?} = socket.assigns
+    stations = Stations.list_stations(tournament.id)
+    # The server asks this of the owner at every join, so the page asks too.
+    owner_on? = Stations.feature_on?(tournament)
 
     socket
+    |> assign(owner_on?: owner_on?, ready?: enabled? and owner_on?)
     |> assign(station_count: length(stations))
     |> stream(:stations, stations, reset: true)
   end
@@ -115,23 +122,22 @@ defmodule OpenPairingsPolisWeb.StationsLive do
     end
   end
 
-  # The buttons are not drawn without the feature; a button not drawn is
-  # still an event anybody can send.
-  def handle_event(_event, _params, %{assigns: %{enabled?: false}} = socket),
-    do:
-      {:noreply,
-       assign(socket, error: gettext("The print station is switched off for your account."))}
+  # The buttons are not drawn without the feature, for this account or for
+  # the tournament's owner; a button not drawn is still an event anybody can
+  # send.
+  def handle_event(_event, _params, %{assigns: %{ready?: false}} = socket),
+    do: {:noreply, assign(socket, error: blocked_text(socket.assigns))}
 
   def handle_event("add_station", _params, socket) do
-    {:ok, join} =
-      Stations.create_join_code(socket.assigns.current_scope, socket.assigns.tournament)
+    case Stations.create_join_code(socket.assigns.current_scope, socket.assigns.tournament) do
+      {:ok, join} ->
+        join = Map.put(join, :qr, PairingsEngine.Mobile.qr_svg(join.url))
+        {:noreply, assign(socket, join: join, note: nil, error: nil)}
 
-    {:noreply,
-     assign(socket,
-       join: Map.put(join, :qr, PairingsEngine.Mobile.qr_svg(join.url)),
-       note: nil,
-       error: nil
-     )}
+      # Switched off since the page last looked. Looking again says so.
+      {:error, :owner_off} ->
+        {:noreply, socket |> assign(join: nil, note: nil, error: nil) |> load_stations()}
+    end
   end
 
   def handle_event("close_join", _params, socket), do: {:noreply, assign(socket, join: nil)}
@@ -236,6 +242,17 @@ defmodule OpenPairingsPolisWeb.StationsLive do
     }
   end
 
+  defp off_text, do: gettext("The print station is switched off for your account.")
+
+  defp owner_off_text,
+    do:
+      gettext(
+        "The account that owns this tournament has the print station switched off, so no print station can join it. Ask its owner to switch on \"Print station\" under Features."
+      )
+
+  defp blocked_text(%{enabled?: false}), do: off_text()
+  defp blocked_text(_assigns), do: owner_off_text()
+
   ## ---------- messages ----------
 
   @impl true
@@ -280,15 +297,23 @@ defmodule OpenPairingsPolisWeb.StationsLive do
 
         <section :if={!@enabled?} id="polis-not-enabled" class="card">
           <p class="hint">
-            {gettext("The print station is switched off for your account.")}
+            {off_text()}
             <.link navigate="/users/features" id="polis-features-link">
               {gettext("Switch it on in your settings.")}
             </.link>
           </p>
         </section>
 
+        <section
+          :if={@tournament && @enabled? && !@owner_on?}
+          id="polis-owner-off"
+          class="card"
+        >
+          <p class="error-note" role="alert">{owner_off_text()}</p>
+        </section>
+
         <%= if @tournament do %>
-          <section :if={@enabled?} id="polis-add" class="card">
+          <section :if={@ready?} id="polis-add" class="card">
             <h2>{gettext("Add a print station")}</h2>
 
             <p class="hint">
@@ -364,7 +389,7 @@ defmodule OpenPairingsPolisWeb.StationsLive do
             <% end %>
           </section>
 
-          <section :if={@enabled? and @station_count > 0} id="polis-print-again" class="card">
+          <section :if={@ready? and @station_count > 0} id="polis-print-again" class="card">
             <h2>{gettext("Print again")}</h2>
 
             <%= if @latest_round > 0 do %>
@@ -471,7 +496,7 @@ defmodule OpenPairingsPolisWeb.StationsLive do
                 {gettext("Remove")}
               </button>
 
-              <div :if={@tournament && @enabled?} style="flex-basis: 100%">
+              <div :if={@tournament && @ready?} style="flex-basis: 100%">
                 <.station_settings
                   station={s}
                   draft={@drafts[s.id]}

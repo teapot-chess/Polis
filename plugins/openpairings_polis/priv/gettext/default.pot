@@ -11,350 +11,354 @@
 msgid ""
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:706
+#: lib/openpairings_polis_web/live/stations_live.ex:736
 #, elixir-autogen, elixir-format
 msgid "\"%{token}\" is not a board number or a range like 40-45."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:703
+#: lib/openpairings_polis_web/live/stations_live.ex:733
 #, elixir-autogen, elixir-format
 msgid "\"%{token}\" is past board 9999."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:700
+#: lib/openpairings_polis_web/live/stations_live.ex:730
 #, elixir-autogen, elixir-format
 msgid "\"%{token}\" runs backwards: put the smaller number first."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:541
+#: lib/openpairings_polis_web/live/stations_live.ex:571
 #, elixir-autogen, elixir-format
 msgid "A PC in the hall with a printer. When you publish a round of %{name}, every print station below prints the pairings and the place cards - each its own share, when you give it one."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:522
+#: lib/openpairings_polis_web/live/stations_live.ex:552
 #, elixir-autogen, elixir-format
 msgid "A print station is a PC in the playing hall with a printer and the Polis program on it. Join it to a tournament in that tournament's Settings, under Print station, and it prints every round the moment you publish it."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:290
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:359
+#: lib/openpairings_polis_web/live/stations_live.ex:317
+#: lib/openpairings_polis_web/live/stations_live.ex:386
 #, elixir-autogen, elixir-format
 msgid "Add a print station"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis/plugin.ex:104
+#: lib/openpairings_polis/plugin.ex:105
 #, elixir-autogen, elixir-format
 msgid "Adds \"Print station\" to a tournament's Settings: join a PC in the hall with a printer, and it prints the pairings and the place cards of every round as soon as you publish it."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:663
+#: lib/openpairings_polis_web/live/stations_live.ex:693
 #, elixir-autogen, elixir-format
 msgid "Board numbers"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:697
+#: lib/openpairings_polis_web/live/stations_live.ex:727
 #, elixir-autogen, elixir-format
 msgid "Boards %{list}."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:635
+#: lib/openpairings_polis_web/live/stations_live.ex:665
 #, elixir-autogen, elixir-format
 msgid "Categories"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:328
+#: lib/openpairings_polis_web/live/stations_live.ex:355
 #, elixir-autogen, elixir-format
 msgid "Copied"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:330
+#: lib/openpairings_polis_web/live/stations_live.ex:357
 #, elixir-autogen, elixir-format
 msgid "Copy"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:346
+#: lib/openpairings_polis_web/live/stations_live.ex:373
 #, elixir-autogen, elixir-format
 msgid "Done"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:694
+#: lib/openpairings_polis_web/live/stations_live.ex:724
 #, elixir-autogen, elixir-format
 msgid "Every board."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:313
+#: lib/openpairings_polis_web/live/stations_live.ex:340
 #, elixir-autogen, elixir-format
 msgid "Join link"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:446
+#: lib/openpairings_polis_web/live/stations_live.ex:476
 #, elixir-autogen, elixir-format
 msgid "Last printed: round %{n}"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:745
+#: lib/openpairings_polis_web/live/stations_live.ex:775
 #, elixir-autogen, elixir-format
 msgid "Last seen %{time} UTC"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:342
+#: lib/openpairings_polis_web/live/stations_live.ex:369
 #, elixir-autogen, elixir-format
 msgid "Make a new link"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:611
+#: lib/openpairings_polis_web/live/stations_live.ex:641
 #, elixir-autogen, elixir-format
 msgid "Name"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:597
+#: lib/openpairings_polis_web/live/stations_live.ex:627
 #, elixir-autogen, elixir-format
 msgid "Name, room and what it prints"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:737
+#: lib/openpairings_polis_web/live/stations_live.ex:767
 #, elixir-autogen, elixir-format
 msgid "Never seen"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:403
+#: lib/openpairings_polis_web/live/stations_live.ex:433
 #, elixir-autogen, elixir-format
 msgid "No print station has joined yet."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:141
+#: lib/openpairings_polis_web/live/stations_live.ex:149
 #, elixir-autogen, elixir-format
 msgid "No round is published yet."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:393
+#: lib/openpairings_polis_web/live/stations_live.ex:423
 #, elixir-autogen, elixir-format
 msgid "No round is published yet. The first one prints by itself."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:653
+#: lib/openpairings_polis_web/live/stations_live.ex:683
 #, elixir-autogen, elixir-format
 msgid "None ticked: every category. A board prints when either player is in a ticked one."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:420
+#: lib/openpairings_polis_web/live/stations_live.ex:450
 #, elixir-autogen, elixir-format
 msgid "Offline"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:420
+#: lib/openpairings_polis_web/live/stations_live.ex:450
 #, elixir-autogen, elixir-format
 msgid "Online"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:293
+#: lib/openpairings_polis_web/live/stations_live.ex:320
 #, elixir-autogen, elixir-format
 msgid "Paste this link into Polis on the hall PC and press Join, or scan the code with Manubrium on your phone to pass the link on to that PC. The link works once, for %{minutes} minutes."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:381
+#: lib/openpairings_polis_web/live/stations_live.ex:408
 #, elixir-autogen, elixir-format
 msgid "Pairings"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:380
+#: lib/openpairings_polis_web/live/stations_live.ex:407
 #, elixir-autogen, elixir-format
 msgid "Pairings and place cards"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:382
+#: lib/openpairings_polis_web/live/stations_live.ex:409
 #, elixir-autogen, elixir-format
 msgid "Place cards"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:366
+#: lib/openpairings_polis_web/live/stations_live.ex:393
 #, elixir-autogen, elixir-format
 msgid "Print again"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:387
+#: lib/openpairings_polis_web/live/stations_live.ex:417
 #, elixir-autogen, elixir-format
 msgid "Print round %{n} again"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis/plugin.ex:34
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis/plugin.ex:80
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis/plugin.ex:102
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:43
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:68
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:519
+#: lib/openpairings_polis/plugin.ex:35
+#: lib/openpairings_polis/plugin.ex:81
+#: lib/openpairings_polis/plugin.ex:103
+#: lib/openpairings_polis_web/live/stations_live.ex:44
+#: lib/openpairings_polis_web/live/stations_live.ex:71
+#: lib/openpairings_polis_web/live/stations_live.ex:549
 #, elixir-autogen, elixir-format
 msgid "Print station"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:129
+#: lib/openpairings_polis_web/live/stations_live.ex:117
 #, elixir-autogen, elixir-format
 msgid "Print station removed."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:400
+#: lib/openpairings_polis_web/live/stations_live.ex:430
 #, elixir-autogen, elixir-format
 msgid "Print stations"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:442
+#: lib/openpairings_polis_web/live/stations_live.ex:472
 #, elixir-autogen, elixir-format
 msgid "Printer: %{printer}"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:721
+#: lib/openpairings_polis_web/live/stations_live.ex:751
 #, elixir-autogen, elixir-format
 msgid "Prints %{categories}"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:718
+#: lib/openpairings_polis_web/live/stations_live.ex:748
 #, elixir-autogen, elixir-format
 msgid "Prints boards %{list}"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:724
+#: lib/openpairings_polis_web/live/stations_live.ex:754
 #, elixir-autogen, elixir-format
 msgid "Prints boards %{list}, %{categories}"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:715
+#: lib/openpairings_polis_web/live/stations_live.ex:745
 #, elixir-autogen, elixir-format
 msgid "Prints everything"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis/plugin.ex:41
+#: lib/openpairings_polis/plugin.ex:42
 #, elixir-autogen, elixir-format
 msgid "Prints the pairings and the place cards on a PC in the playing hall the moment a round is published."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:466
+#: lib/openpairings_polis_web/live/stations_live.ex:496
 #, elixir-autogen, elixir-format
 msgid "Remove"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:463
+#: lib/openpairings_polis_web/live/stations_live.ex:493
 #, elixir-autogen, elixir-format
 msgid "Remove this print station? It stops printing for this tournament."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:618
+#: lib/openpairings_polis_web/live/stations_live.ex:648
 #, elixir-autogen, elixir-format
 msgid "Room"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:672
+#: lib/openpairings_polis_web/live/stations_live.ex:702
 #, elixir-autogen, elixir-format
 msgid "Save"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:183
+#: lib/openpairings_polis_web/live/stations_live.ex:191
 #, elixir-autogen, elixir-format
 msgid "Saved. The station hears of it at once when it is online."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:744
+#: lib/openpairings_polis_web/live/stations_live.ex:774
 #, elixir-autogen, elixir-format
 msgid "Seen %{n} min ago"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:743
+#: lib/openpairings_polis_web/live/stations_live.ex:773
 #, elixir-autogen, elixir-format
 msgid "Seen just now"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:148
+#: lib/openpairings_polis_web/live/stations_live.ex:156
 #, elixir-autogen, elixir-format
 msgid "Sent to every print station that is online: round %{n}."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:538
+#: lib/openpairings_polis_web/live/stations_live.ex:568
 #, elixir-autogen, elixir-format
 msgid "Settings - Print station"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:283
+#: lib/openpairings_polis_web/live/stations_live.ex:302
 #, elixir-autogen, elixir-format
 msgid "Switch it on in your settings."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:133
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:205
+#: lib/openpairings_polis_web/live/stations_live.ex:121
+#: lib/openpairings_polis_web/live/stations_live.ex:213
 #, elixir-autogen, elixir-format
 msgid "That print station is not there any more."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:192
+#: lib/openpairings_polis_web/live/stations_live.ex:200
 #, elixir-autogen, elixir-format
 msgid "The board numbers do not read. Use numbers and ranges: 1-20, 35, 40-45."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:108
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:281
+#: lib/openpairings_polis_web/live/stations_live.ex:245
 #, elixir-autogen, elixir-format
 msgid "The print station is switched off for your account."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:683
+#: lib/openpairings_polis_web/live/stations_live.ex:713
 #, elixir-autogen, elixir-format
 msgid "Undo changes"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:335
+#: lib/openpairings_polis_web/live/stations_live.ex:362
 #, elixir-autogen, elixir-format
 msgid "Valid until %{time} UTC, for one print station."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:378
+#: lib/openpairings_polis_web/live/stations_live.ex:405
 #, elixir-autogen, elixir-format
 msgid "What"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:580
+#: lib/openpairings_polis_web/live/stations_live.ex:610
 #, elixir-autogen, elixir-format
 msgid "%{room} (not a room of this tournament)"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:732
+#: lib/openpairings_polis_web/live/stations_live.ex:762
 #, elixir-autogen, elixir-format
 msgid "%{room} has no boards yet, so nothing prints"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:733
+#: lib/openpairings_polis_web/live/stations_live.ex:763
 #, elixir-autogen, elixir-format
 msgid "In %{room}: %{share}"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:578
+#: lib/openpairings_polis_web/live/stations_live.ex:608
 #, elixir-autogen, elixir-format
 msgid "No room: the whole hall"
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:200
+#: lib/openpairings_polis_web/live/stations_live.ex:208
 #, elixir-autogen, elixir-format
 msgid "That room is not one of this tournament's rooms any more."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:632
+#: lib/openpairings_polis_web/live/stations_live.ex:662
 #, elixir-autogen, elixir-format
 msgid "This tournament has no rooms yet. They are made in Settings, Rooms."
 msgstr ""
 
-#: c:/Users/jorian/AppData/Local/Temp/claude/C--Users-jorian-Desktop-02cloud-VPS-projects-openpairings/65f91aaf-60db-40d5-822a-f101e889fdbc/scratchpad/polis_hosted/plugins/polis/lib/openpairings_polis_web/live/stations_live.ex:622
+#: lib/openpairings_polis_web/live/stations_live.ex:652
 #, elixir-autogen, elixir-format
 msgid "Typed on the station before this tournament had rooms. It is a label only: the station prints the whole hall until you pick a room."
 msgstr ""
 
-#: lib/openpairings_polis_web/live/stations_live.ex
+#: lib/openpairings_polis_web/live/stations_live.ex:410
 #, elixir-autogen, elixir-format
 msgid "Standings"
 msgstr ""
 
-#: lib/openpairings_polis_web/live/stations_live.ex
+#: lib/openpairings_polis_web/live/stations_live.ex:411
 #, elixir-autogen, elixir-format
 msgid "Player list"
 msgstr ""
 
-#: lib/openpairings_polis_web/live/stations_live.ex
+#: lib/openpairings_polis_web/live/stations_live.ex:412
 #, elixir-autogen, elixir-format
 msgid "Result slips"
+msgstr ""
+
+#: lib/openpairings_polis_web/live/stations_live.ex:249
+#, elixir-autogen, elixir-format
+msgid "The account that owns this tournament has the print station switched off, so no print station can join it. Ask its owner to switch on \"Print station\" under Features."
 msgstr ""
