@@ -15,6 +15,8 @@ tagged so that a version can be skimmed:
 
 ## [Unreleased]
 
+## [0.7.1] - 2026-12-01
+
 - [Fix] **A tournament whose owner has the print station switched off no longer hands out join links.** The page offered the link, the server refused it, and Polis reported it "used or expired", which it was neither. Another link met the same end, indefinitely. The page now says the owner has to switch on "Print station" under Features, and offers nothing that cannot work. Stations already joined are still listed and can still be removed. This is the OpenPairings plug-in; Polis itself only gained a sentence in its manual.
 - [Removed] **Three functions nobody called.** A setter for the device name that no page offers, and two getters for the PIN length limits that the validator reads from its own attributes. The sweep found nothing slow; the station has never had enough data to be slow with.
 
