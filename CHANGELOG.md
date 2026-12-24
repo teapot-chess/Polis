@@ -15,6 +15,7 @@ tagged so that a version can be skimmed:
 
 ## [Unreleased]
 
+- [Security] Phoenix 1.8.19, LiveView 1.2.18, Plug 1.21.0 and Mint 1.12.1, past this week's advisories (EEF-CVE-2026-134907, -140329, -147458, -155471 and a few smaller ones).
 - [Security] Built with Erlang/OTP 29.2.1. The one before could accept a server that shows no certificate (CVE-2026-89422).
 - [Security] yaml_elixir 2.13.0 (EEF-CVE-2026-140436), Phoenix 1.8.18 and LiveView 1.2.16 (EEF-CVE-2026-144442).
 
