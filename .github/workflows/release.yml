@@ -169,7 +169,7 @@ jobs:
       # One OTP everywhere. On Linux and Windows setup-beam installs it; on
       # the Mac rel/macos/build_otp.sh compiles it, with this OpenSSL and
       # this exact Elixir (setup-beam's "1.20" is the newest 1.20 there).
-      OTP_VERSION: "29.0.5"
+      OTP_VERSION: "29.2.1"
       OPENSSL_VERSION: "3.5.9"
       ELIXIR_VERSION: "1.20.4"
 
@@ -230,9 +230,9 @@ jobs:
           path: |
             deps
             _build/prod/lib
-          key: release-${{ matrix.target }}-${{ matrix.runner }}-otp29.0.5-ex1.20-macos${{ env.MACOSX_DEPLOYMENT_TARGET }}-${{ hashFiles('mix.lock') }}
+          key: release-${{ matrix.target }}-${{ matrix.runner }}-otp29.2.1-ex1.20-macos${{ env.MACOSX_DEPLOYMENT_TARGET }}-${{ hashFiles('mix.lock') }}
           restore-keys: |
-            release-${{ matrix.target }}-${{ matrix.runner }}-otp29.0.5-ex1.20-macos${{ env.MACOSX_DEPLOYMENT_TARGET }}-
+            release-${{ matrix.target }}-${{ matrix.runner }}-otp29.2.1-ex1.20-macos${{ env.MACOSX_DEPLOYMENT_TARGET }}-
 
       # The launcher (rel/windows/launcher.c) is compiled with `zig cc`.
       - uses: mlugg/setup-zig@d1434d08867e3ee9daa34448df10607b98908d29 # v2.2.1

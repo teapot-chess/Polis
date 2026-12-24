@@ -15,6 +15,7 @@ tagged so that a version can be skimmed:
 
 ## [Unreleased]
 
+- [Security] Built with Erlang/OTP 29.2.1. The one before could accept a server that shows no certificate (CVE-2026-89422).
 - [Security] yaml_elixir 2.13.0 (EEF-CVE-2026-140436), Phoenix 1.8.18 and LiveView 1.2.16 (EEF-CVE-2026-144442).
 
 ## [0.7.1] - 2026-12-01
