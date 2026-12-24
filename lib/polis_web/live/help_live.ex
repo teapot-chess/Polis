@@ -162,8 +162,7 @@ defmodule PolisWeb.HelpLive do
           <h2>Waar Polis bewaart wat het weet</h2>
           <p>
             Eén map, nooit binnen het programma zelf, zodat een update of het verwijderen van Polis er niet aan komt: op Windows <span class="mono">%LOCALAPPDATA%\PolisData</span>, op een Mac <span class="mono">~/Library/Application Support/PolisData</span>, op Linux met install.sh <span class="mono">/var/lib/polis</span>, anders <span class="mono">~/.polis</span>. De omgevingsvariabele
-            <span class="mono">POLIS_DATA</span>
-            kiest een andere.
+            <span class="mono">POLIS_DATA</span> kiest een andere.
           </p>
           <p>
             Daarin staan de toernooien met hun sleutels, de instellingen en de laatste vijftig afdrukken. Geef die map aan niemand: met de sleutels kan een ander zich als dit station aanmelden.
@@ -325,8 +324,7 @@ defmodule PolisWeb.HelpLive do
           <h2>Where Polis keeps what it knows</h2>
           <p>
             One folder, never inside the program itself, so that an update or removing Polis does not touch it: on Windows <span class="mono">%LOCALAPPDATA%\PolisData</span>, on a Mac <span class="mono">~/Library/Application Support/PolisData</span>, on Linux with install.sh <span class="mono">/var/lib/polis</span>, otherwise <span class="mono">~/.polis</span>. The environment variable
-            <span class="mono">POLIS_DATA</span>
-            picks another.
+            <span class="mono">POLIS_DATA</span> picks another.
           </p>
           <p>
             In it are the tournaments with their keys, the settings and the last fifty prints. Give that folder to nobody: with the keys, someone else can sign in as this station.

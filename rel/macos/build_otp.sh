@@ -41,7 +41,7 @@ export MACOSX_DEPLOYMENT_TARGET
 
 # SHA-256 of the exact files, as GitHub lists them on each release page.
 case "$OTP_VERSION" in
-  29.0.5) otp_sha256=86f6f40d4638852b0383235b02a70d8450184e441e83a06a108bf8e5bf1b2e04 ;;
+  29.2.1) otp_sha256=f0e009b4279f0ec8c1071b470e83203ffe510ba48ac978f1f5ab394552b72491 ;;
   *) echo "::error::no checksum for otp_src_$OTP_VERSION.tar.gz in build_otp.sh" >&2; exit 1 ;;
 esac
 case "$OPENSSL_VERSION" in
