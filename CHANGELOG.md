@@ -15,6 +15,8 @@ tagged so that a version can be skimmed:
 
 ## [Unreleased]
 
+- [Security] Mint 1.12.2, past EEF-CVE-2026-155482: a server could keep the program busy with a number that was too long.
+
 ## [0.7.2] - 2026-12-24
 
 - [Security] Phoenix 1.8.19, LiveView 1.2.18, Plug 1.21.0 and Mint 1.12.1, past this week's advisories (EEF-CVE-2026-134907, -140329, -147458, -155471 and a few smaller ones).
