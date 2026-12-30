@@ -15,6 +15,8 @@ tagged so that a version can be skimmed:
 
 ## [Unreleased]
 
+## [0.7.3] - 2026-12-30
+
 - [Security] Mint 1.12.2, past EEF-CVE-2026-155482: a server could keep the program busy with a number that was too long.
 
 ## [0.7.2] - 2026-12-24
