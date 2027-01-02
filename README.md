@@ -206,4 +206,4 @@ pairings.cloud since 2026-10-18: [docs/openpairings-integration.md](docs/openpai
 
 ## Licence
 
-Source published for reference under the Microsoft Reference Source License (Ms-RSL), copyright 2026 Jorian Burssens. The builds we publish (downloads, app stores, the Alnasl Pi image) may be used free of charge to run chess events; that permission covers our builds, not builds you make yourself. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+Source published for reference under the Microsoft Reference Source License (Ms-RSL), copyright 2026-2027 Jorian Burssens. The builds we publish (downloads, app stores, the Alnasl Pi image) may be used free of charge to run chess events; that permission covers our builds, not builds you make yourself. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
